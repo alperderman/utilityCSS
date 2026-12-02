@@ -130,9 +130,9 @@
 .grid\-y>.cell.\-pull\-11, .grid\-y.\-reverse>.cell.\-push\-11 { margin: 0 0 calc(100% * 11 / 12) 0; }
 .grid\-y>.cell.\-pull\-12, .grid\-y.\-reverse>.cell.\-push\-12 { margin: 0 0 100% 0; }
 
-.grid\-x>.cell.\-left, .grid\-x.\-reverse>.cell.\-right { margin: 0 auto 0 0; }
-.grid\-x>.cell.\-center                                 { margin: 0 auto 0 auto; }
-.grid\-x>.cell.\-right, .grid\-x.\-reverse>.cell.\-left { margin: 0 0 0 auto; }
+.grid\-x>.cell.\-left, .grid\-x.\-reverse>.cell.\-right { margin-right: auto; }
+.grid\-x>.cell.\-center                                 { margin-right: auto; margin-left: auto; }
+.grid\-x>.cell.\-right, .grid\-x.\-reverse>.cell.\-left { margin-left: auto; }
 .grid\-x>.cell.\-top      { align-self: flex-start; }
 .grid\-x>.cell.\-middle   { align-self: center; }
 .grid\-x>.cell.\-bottom   { align-self: flex-end; }
@@ -142,9 +142,9 @@
 .grid\-y>.cell.\-left     { align-self: flex-start; }
 .grid\-y>.cell.\-center   { align-self: center; }
 .grid\-y>.cell.\-right    { align-self: flex-end; }
-.grid\-y>.cell.\-top, .grid\-y.\-reverse>.cell.\-bottom { margin: 0 0 auto 0; }
-.grid\-y>.cell.\-middle                                 { margin: auto 0 auto 0; }
-.grid\-y>.cell.\-bottom, .grid\-y.\-reverse>.cell.\-top { margin: auto 0 0 0; }
+.grid\-y>.cell.\-top, .grid\-y.\-reverse>.cell.\-bottom { margin-bottom: auto; }
+.grid\-y>.cell.\-middle                                 { margin-top: auto; margin-bottom: auto; }
+.grid\-y>.cell.\-bottom, .grid\-y.\-reverse>.cell.\-top { margin-top: auto; }
 .grid\-y>.cell.\-stretch  { align-self: stretch; }
 .grid\-y>.cell.\-baseline { align-self: baseline; }
 
@@ -269,9 +269,9 @@ screen and (min-width: 40em) {
 .grid\-y>.cell.\-pull\-11\_medium, .grid\-y.\-reverse>.cell.\-push\-11\_medium, .grid\-y.\-reverse\_medium>.cell.\-push\-11\_medium { margin: 0 0 calc(100% * 11 / 12) 0; }
 .grid\-y>.cell.\-pull\-12\_medium, .grid\-y.\-reverse>.cell.\-push\-12\_medium, .grid\-y.\-reverse\_medium>.cell.\-push\-12\_medium { margin: 0 0 100% 0; }
 
-.grid\-x>.cell.\-left\_medium, .grid\-x.\-reverse>.cell.\-right\_medium, .grid\-x.\-reverse\_medium>.cell.\-right\_medium { margin: 0 auto 0 0; }
-.grid\-x>.cell.\-center\_medium                                                                                           { margin: 0 auto 0 auto; }
-.grid\-x>.cell.\-right\_medium, .grid\-x.\-reverse>.cell.\-left\_medium, .grid\-x.\-reverse\_medium>.cell.\-left\_medium  { margin: 0 0 0 auto; }
+.grid\-x>.cell.\-left\_medium, .grid\-x.\-reverse>.cell.\-right\_medium, .grid\-x.\-reverse\_medium>.cell.\-right\_medium { margin-right: auto; }
+.grid\-x>.cell.\-center\_medium                                                                                           { margin-right: auto; margin-left: auto; }
+.grid\-x>.cell.\-right\_medium, .grid\-x.\-reverse>.cell.\-left\_medium, .grid\-x.\-reverse\_medium>.cell.\-left\_medium  { margin-left: auto; }
 .grid\-x>.cell.\-top\_medium      { align-self: flex-start; }
 .grid\-x>.cell.\-middle\_medium   { align-self: center; }
 .grid\-x>.cell.\-bottom\_medium   { align-self: flex-end; }
@@ -281,9 +281,9 @@ screen and (min-width: 40em) {
 .grid\-y>.cell.\-left\_medium     { align-self: flex-start; }
 .grid\-y>.cell.\-center\_medium   { align-self: center; }
 .grid\-y>.cell.\-right\_medium    { align-self: flex-end; }
-.grid\-y>.cell.\-top\_medium, .grid\-y.\-reverse>.cell.\-bottom\_medium, .grid\-y.\-reverse\_medium>.cell.\-bottom\_medium { margin: 0 0 auto 0; }
-.grid\-y>.cell.\-middle\_medium                                                                                            { margin: auto 0 auto 0; }
-.grid\-y>.cell.\-bottom\_medium, .grid\-y.\-reverse>.cell.\-top\_medium, .grid\-y.\-reverse\_medium>.cell.\-top\_medium    { margin: auto 0 0 0; }
+.grid\-y>.cell.\-top\_medium, .grid\-y.\-reverse>.cell.\-bottom\_medium, .grid\-y.\-reverse\_medium>.cell.\-bottom\_medium { margin-bottom: auto; }
+.grid\-y>.cell.\-middle\_medium                                                                                            { margin-top: auto; margin-bottom: auto; }
+.grid\-y>.cell.\-bottom\_medium, .grid\-y.\-reverse>.cell.\-top\_medium, .grid\-y.\-reverse\_medium>.cell.\-top\_medium    { margin-top: auto; }
 .grid\-y>.cell.\-stretch\_medium  { align-self: stretch; }
 .grid\-y>.cell.\-baseline\_medium { align-self: baseline; }
 }
@@ -409,9 +409,9 @@ screen and (min-width: 64em) {
 .grid\-y>.cell.\-pull\-11\_large, .grid\-y.\-reverse>.cell.\-push\-11\_large, .grid\-y.\-reverse\_medium>.cell.\-push\-11\_large, .grid\-y.\-reverse\_large>.cell.\-push\-11\_large { margin: 0 0 calc(100% * 11 / 12) 0; }
 .grid\-y>.cell.\-pull\-12\_large, .grid\-y.\-reverse>.cell.\-push\-12\_large, .grid\-y.\-reverse\_medium>.cell.\-push\-12\_large, .grid\-y.\-reverse\_large>.cell.\-push\-12\_large { margin: 0 0 100% 0; }
 
-.grid\-x>.cell.\-left\_large, .grid\-x.\-reverse>.cell.\-right\_large, .grid\-x.\-reverse\_medium>.cell.\-right\_large, .grid\-x.\-reverse\_large>.cell.\-right\_large { margin: 0 auto 0 0; }
-.grid\-x>.cell.\-center\_large                                                                                                                                         { margin: 0 auto 0 auto; }
-.grid\-x>.cell.\-right\_large, .grid\-x.\-reverse>.cell.\-left\_large, .grid\-x.\-reverse\_medium>.cell.\-left\_large, .grid\-x.\-reverse\_large>.cell.\-left\_large   { margin: 0 0 0 auto; }
+.grid\-x>.cell.\-left\_large, .grid\-x.\-reverse>.cell.\-right\_large, .grid\-x.\-reverse\_medium>.cell.\-right\_large, .grid\-x.\-reverse\_large>.cell.\-right\_large { margin-right: auto; }
+.grid\-x>.cell.\-center\_large                                                                                                                                         { margin-right: auto; margin-left: auto; }
+.grid\-x>.cell.\-right\_large, .grid\-x.\-reverse>.cell.\-left\_large, .grid\-x.\-reverse\_medium>.cell.\-left\_large, .grid\-x.\-reverse\_large>.cell.\-left\_large   { margin-left: auto; }
 .grid\-x>.cell.\-top\_large      { align-self: flex-start; }
 .grid\-x>.cell.\-middle\_large   { align-self: center; }
 .grid\-x>.cell.\-bottom\_large   { align-self: flex-end; }
@@ -421,9 +421,9 @@ screen and (min-width: 64em) {
 .grid\-y>.cell.\-left\_large     { align-self: flex-start; }
 .grid\-y>.cell.\-center\_large   { align-self: center; }
 .grid\-y>.cell.\-right\_large    { align-self: flex-end; }
-.grid\-y>.cell.\-top\_large, .grid\-y.\-reverse>.cell.\-bottom\_large, .grid\-y.\-reverse\_medium>.cell.\-bottom\_large, .grid\-y.\-reverse\_large>.cell.\-bottom\_large { margin: 0 0 auto 0; }
-.grid\-y>.cell.\-middle\_large                                                                                                                                           { margin: auto 0 auto 0; }
-.grid\-y>.cell.\-bottom\_large, .grid\-y.\-reverse>.cell.\-top\_large, .grid\-y.\-reverse\_medium>.cell.\-top\_large, .grid\-y.\-reverse\_large>.cell.\-top\_large       { margin: auto 0 0 0; }
+.grid\-y>.cell.\-top\_large, .grid\-y.\-reverse>.cell.\-bottom\_large, .grid\-y.\-reverse\_medium>.cell.\-bottom\_large, .grid\-y.\-reverse\_large>.cell.\-bottom\_large { margin-bottom: auto; }
+.grid\-y>.cell.\-middle\_large                                                                                                                                           { margin-top: auto; margin-bottom: auto; }
+.grid\-y>.cell.\-bottom\_large, .grid\-y.\-reverse>.cell.\-top\_large, .grid\-y.\-reverse\_medium>.cell.\-top\_large, .grid\-y.\-reverse\_large>.cell.\-top\_large       { margin-top: auto; }
 .grid\-y>.cell.\-stretch\_large  { align-self: stretch; }
 .grid\-y>.cell.\-baseline\_large { align-self: baseline; }
 }
@@ -548,9 +548,9 @@ screen and (min-width: 64em) {
 .grid\-y>.cell.\-pull\-11\_print, .grid\-y.\-reverse>.cell.\-push\-11\_print, .grid\-y.\-reverse\_print>.cell.\-push\-11\_print { margin: 0 0 calc(100% * 11 / 12) 0; }
 .grid\-y>.cell.\-pull\-12\_print, .grid\-y.\-reverse>.cell.\-push\-12\_print, .grid\-y.\-reverse\_print>.cell.\-push\-12\_print { margin: 0 0 100% 0; }
 
-.grid\-x>.cell.\-left\_print, .grid\-x.\-reverse>.cell.\-right\_print, .grid\-x.\-reverse\_print>.cell.\-right\_print { margin: 0 auto 0 0; }
-.grid\-x>.cell.\-center\_print                                                                                        { margin: 0 auto 0 auto; }
-.grid\-x>.cell.\-right\_print, .grid\-x.\-reverse>.cell.\-left\_print, .grid\-x.\-reverse\_print>.cell.\-left\_print  { margin: 0 0 0 auto; }
+.grid\-x>.cell.\-left\_print, .grid\-x.\-reverse>.cell.\-right\_print, .grid\-x.\-reverse\_print>.cell.\-right\_print { margin-right: auto; }
+.grid\-x>.cell.\-center\_print                                                                                        { margin-right: auto; margin-left: auto; }
+.grid\-x>.cell.\-right\_print, .grid\-x.\-reverse>.cell.\-left\_print, .grid\-x.\-reverse\_print>.cell.\-left\_print  { margin-left: auto; }
 .grid\-x>.cell.\-top\_print      { align-self: flex-start; }
 .grid\-x>.cell.\-middle\_print   { align-self: center; }
 .grid\-x>.cell.\-bottom\_print   { align-self: flex-end; }
@@ -560,9 +560,9 @@ screen and (min-width: 64em) {
 .grid\-y>.cell.\-left\_print     { align-self: flex-start; }
 .grid\-y>.cell.\-center\_print   { align-self: center; }
 .grid\-y>.cell.\-right\_print    { align-self: flex-end; }
-.grid\-y>.cell.\-top\_print, .grid\-y.\-reverse>.cell.\-bottom\_print, .grid\-y.\-reverse\_print>.cell.\-bottom\_print { margin: 0 0 auto 0; }
-.grid\-y>.cell.\-middle\_print                                                                                         { margin: auto 0 auto 0; }
-.grid\-y>.cell.\-bottom\_print, .grid\-y.\-reverse>.cell.\-top\_print, .grid\-y.\-reverse\_print>.cell.\-top\_print    { margin: auto 0 0 0; }
+.grid\-y>.cell.\-top\_print, .grid\-y.\-reverse>.cell.\-bottom\_print, .grid\-y.\-reverse\_print>.cell.\-bottom\_print { margin-bottom: auto; }
+.grid\-y>.cell.\-middle\_print                                                                                         { margin-top: auto; margin-bottom: auto; }
+.grid\-y>.cell.\-bottom\_print, .grid\-y.\-reverse>.cell.\-top\_print, .grid\-y.\-reverse\_print>.cell.\-top\_print    { margin-top: auto; }
 .grid\-y>.cell.\-stretch\_print  { align-self: stretch; }
 .grid\-y>.cell.\-baseline\_print { align-self: baseline; }
 }
